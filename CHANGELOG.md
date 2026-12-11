@@ -8,6 +8,14 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.0.12] - 2026-12-11
+
+- Open large chapter lists and refresh light-novel sources faster. Chapter updates are saved together so an interrupted refresh preserves the previous catalogue.
+- Reduced work while scrolling long novels and comics, ranking search suggestions, and checking source status in the background.
+- Bulk downloads reuse the chapter list and update saved chapters individually. Large libraries spend less time looking up reading history.
+- Home and Discover stop fetching unused recommendations when you leave the page.
+- The home screen loads a smaller initial script and fetches the reader and source-management controls when needed.
+
 ## [3.0.11] - 2026-12-11
 
 - Fixed NovelPhoenix installation by supporting LNReader’s plugin error library. First-time setup now lets you continue to your library while source setup is running or needs attention.
