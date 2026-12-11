@@ -8,6 +8,10 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.0.11] - 2026-12-11
+
+- Fixed NovelPhoenix installation by supporting LNReader’s plugin error library. First-time setup now lets you continue to your library while source setup is running or needs attention.
+
 ## [3.0.10] - 2026-12-11
 
 - Added hands-free auto-scroll for novels and vertical comics, with adjustable speed and customizable shortcuts for starting, pausing, and changing speed.
