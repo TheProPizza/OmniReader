@@ -8,6 +8,14 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.0.10] - 2026-12-11
+
+- Added hands-free auto-scroll for novels and vertical comics, with adjustable speed and customizable shortcuts for starting, pausing, and changing speed.
+
+## [3.0.9] - 2026-12-11
+
+- Drag zoomed PDF pages with a mouse. Zoomed comic spreads keep both pages reachable, and dragging sideways on a touchscreen pans the spread without turning the page.
+
 ## [3.0.8] - 2026-11-20
 
 - Large searches group editions faster. Novel aliases now match across apostrophe differences, fractional volumes stay separate, and a comic and novel can both appear when a source reuses an ID.
