@@ -8,6 +8,14 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.0.14] - 2026-12-11
+
+- Keep downloaded chapters marked when reopening a comic or when its preferred scanlator changes. Offline downloads now shows the browser storage location.
+
+## [3.0.13] - 2026-12-11
+
+- Fixed chapter downloads from comic extensions and restored access to saved comic pages offline. Bulk comic downloads now use a separate request limit from the library.
+
 ## [3.0.12] - 2026-12-11
 
 - Open large chapter lists and refresh light-novel sources faster. Chapter updates are saved together so an interrupted refresh preserves the previous catalogue.
