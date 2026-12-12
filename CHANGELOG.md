@@ -8,6 +8,10 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.0.17] - 2026-12-12
+
+- Windows releases now ship the portable desktop edition. Application updates link to the new desktop ZIP and show how to bring over your library.
+
 ## [3.0.16] - 2026-12-12
 
 - The Tauri desktop edition now runs from one extracted folder. The launcher, Node runtime, library, logs, and desktop offline storage move together.
