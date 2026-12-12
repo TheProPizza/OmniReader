@@ -8,6 +8,14 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.0.16] - 2026-12-12
+
+- The Tauri desktop edition now runs from one extracted folder. The launcher, Node runtime, library, logs, and desktop offline storage move together.
+
+## [3.0.15] - 2026-12-11
+
+- Added the foundation for a standalone Windows desktop edition using Tauri, with a bundled Node backend and a separate desktop storage profile.
+
 ## [3.0.14] - 2026-12-11
 
 - Keep downloaded chapters marked when reopening a comic or when its preferred scanlator changes. Offline downloads now shows the browser storage location.
