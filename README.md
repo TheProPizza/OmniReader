@@ -53,11 +53,11 @@ Browse MangaBaka, AniList or MyAnimeList rankings, or search your enabled source
 | **Bring your own books** | Import EPUB, CBZ, CBR, PDF, text, HTML and Markdown files. |
 | **Read EPUB and PDF** | EPUB typography and themes; PDF zoom, page navigation and bookmarks. Resume reading between OmniReader devices. |
 | **Read on another device** | Optional home-network access from a phone or tablet. |
-| **Connect AniList** | Match library titles and sync supported reading progress. |
+| **Connect AniList** | Import manga and light novels, sync progress and see personalised recommendations. |
 | **Save for offline reading** | Download chapters from sources that permit it. |
 | **Make it yours** | Liquid Glass is the default interface, with a Classic option in Settings. Both work with every colour theme; title pages show background artwork when available. |
 
-AniList’s first connection needs a public application Client ID. The PC owner can set this up once from **Settings → AniList sync → Connect to AniList**, without editing server files or entering a client secret.
+Open **Settings → AniList → Connect to AniList** and approve in your browser. If prompted, follow the one-time setup to register the public Client ID. Never enter a client secret.
 
 Source availability depends on third-party websites and extensions. Manage comic sources and LNReader novel extensions in **Sources**.
 
