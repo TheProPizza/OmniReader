@@ -4,7 +4,7 @@
 
 **Manga, manhwa, manhua, light novels and books. One library.**
 
-A reader that runs on your Windows PC and opens in your browser.
+A portable desktop reader for Windows.
 Pick up where you left off, discover something new, or bring your own books.
 
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square)
@@ -65,9 +65,9 @@ Source availability depends on third-party websites and extensions. Manage comic
 
 ## Getting started
 
-1. **[Download the Windows ZIP](https://github.com/TheProPizza/OmniReader/releases/latest)** and extract the whole archive to a folder you want to keep.
-2. Open **Start OmniReader**. The first launch prepares the reading engines and sources, so keep your internet connection on. You do not need to install Node.js or Java yourself.
-3. Start reading in your browser. Use **Stop OmniReader** when you want to shut it down.
+1. **[Download the Desktop Portable x64 ZIP](https://github.com/TheProPizza/OmniReader/releases/latest)** and extract the whole archive to a folder you want to keep.
+2. Open **OmniReader.exe**. The first launch prepares the reading engines and sources. Windows needs the Microsoft WebView2 Runtime to display the app.
+3. To pin OmniReader, right-click its running taskbar icon and choose **Pin to taskbar**.
 
 > **Download the release ZIP:** GitHub's **Code → Download ZIP** contains the source code, rather than the Windows package.
 
@@ -79,9 +79,9 @@ Open **Settings → Phone Access** on your PC and enable **Local Access**. Conne
 
 ## Updates and your library
 
-On your Windows host PC, go to **Settings → Application updates → Check for updates → Download & install**. OmniReader verifies the Windows ZIP before installation and refreshes the current tab when the updated app is ready. Phone browsers cannot install updates.
+In **Settings → Application updates**, check for a new desktop ZIP. Close OmniReader, extract the new ZIP to its own folder, then copy your existing `data/` folder and optional `.env` beside the new `OmniReader.exe`.
 
-For a manual upgrade, stop OmniReader and replace the application files using the new Windows ZIP.
+If you are upgrading from the browser edition, close it with **Stop OmniReader.vbs** before copying your data. Offline chapters saved by the browser can be downloaded again in the desktop app.
 
 > **Keep your entire `data/` folder and any `.env` file.** They contain your library, downloads, reading progress and configuration. Do not replace them with a fresh installation.
 
@@ -89,7 +89,7 @@ Stable Windows packages are published on the [public releases page](https://gith
 
 ## Need help?
 
-- **The app will not start:** check `data/launcher.log`.
+- **The app will not start:** check `data/desktop.log`.
 - **Comic sources are not working:** open **Sources** and use the restart or startup-report options.
 - **One source will not load:** the website or extension may be unavailable; try another supported source.
 
