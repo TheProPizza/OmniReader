@@ -8,6 +8,12 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.1.0] - 2026-12-12
+
+- Connect AniList from Settings in your default browser. Import your manga and light novels, find reading sources, and choose automatic tracking, scores and favourites.
+- Check AniList statistics, recent activity and recommendations. Queued updates survive restarts, and imported chapter counts keep your local page positions intact.
+- The portable Windows ZIP contains far fewer files for faster extraction. OmniReader now starts its precompiled backend without loading a TypeScript compiler.
+
 ## [3.0.17] - 2026-12-12
 
 - Windows releases now ship the portable desktop edition. Application updates link to the new desktop ZIP and show how to bring over your library.
