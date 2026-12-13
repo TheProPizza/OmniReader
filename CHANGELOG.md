@@ -8,6 +8,12 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.3.0] - 2026-12-13
+
+- Signing in brings your AniList manga and light novels into My Library. Automatic sync now finds new titles even when you start with zero matches. Use Import AniList library to restore titles you removed locally.
+- Browse linked books in My Library’s AniList tab and manage your connection from the new AniList page.
+- See your library by reading status and format in Stats, alongside your AniList chapter, volume and score totals.
+
 ## [3.2.3] - 2026-12-13
 
 - Choose Connect to AniList and approve OmniReader in your browser. The Windows app now uses its registered callback automatically. Existing custom AniList connections keep their saved setup.
