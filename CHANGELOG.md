@@ -8,6 +8,34 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.3.9] - 2026-12-13
+
+- Removed the File menu bar beneath the Windows title bar to give the reader more space.
+- Discover defaults to AniList and features story previews, numbered rankings and compact filters.
+- Drag sidebar tabs to reorder them. My books combines local and AniList titles, with summary cards moved to Stats.
+- Open related titles from a series timeline, including prequels, sequels, spin-offs and adaptations.
+- Continue in light novel suggests a starting chapter from shared chapter titles or explicit references. Review the suggestion or choose your own starting point.
+
+## [3.3.8] - 2026-12-13
+
+- Explore prequels, sequels, side stories and adaptations in Series timeline. Continue in light novel compares chapter titles and explicit novel references, lets you review the starting point and remembers your choice on this device.
+
+## [3.3.7] - 2026-12-13
+
+- My books now shows local and AniList titles together without a separate AniList library tab. Library summary cards now live on the Stats page.
+
+## [3.3.6] - 2026-12-13
+
+- Open prequels, sequels, comic adaptations and light novel versions directly from title pages when AniList lists them.
+
+## [3.3.5] - 2026-12-13
+
+- Drag the handle beside a tab in Customise sidebar to move it. You can also focus the handle and use the up and down arrow keys.
+
+## [3.3.4] - 2026-12-13
+
+- Discover now opens on AniList with featured stories, numbered rankings and a more compact search and filter layout. MangaBaka and MyAnimeList remain available.
+
 ## [3.3.3] - 2026-12-13
 
 - The AniList tab now shows reading and anime stats, top genres, recent activity, recommendations, followers and mutual friends. Account and sync controls remain in Settings.
