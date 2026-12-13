@@ -8,6 +8,10 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.2.0] - 2026-12-13
+
+- Choose Auto panel crop in comic reading settings to step through panels one at a time or scroll through them like a webtoon. Panels follow your reading direction, and pages without clear gutters stay whole.
+
 ## [3.1.1] - 2026-12-12
 
 - Update the portable Windows app from Settings with a background download, a verified restart and automatic recovery if the new reader cannot start. Optional automatic updates can be postponed while reading.
