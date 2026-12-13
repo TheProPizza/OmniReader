@@ -8,6 +8,10 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.2.2] - 2026-12-13
+
+- Open AniList developer settings in your default browser from the desktop app. You can also copy the link and follow the setup instructions manually.
+
 ## [3.2.1] - 2026-12-13
 
 - Connect to AniList using a browser authorization code. Enter your AniList app’s Client ID and Client Secret once in Settings. OmniReader stores the secret encrypted on your PC.
