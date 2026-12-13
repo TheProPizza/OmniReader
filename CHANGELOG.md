@@ -8,6 +8,10 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.1.1] - 2026-12-12
+
+- Update the portable Windows app from Settings with a background download, a verified restart and automatic recovery if the new reader cannot start. Optional automatic updates can be postponed while reading.
+
 ## [3.1.0] - 2026-12-12
 
 - Connect AniList from Settings in your default browser. Import your manga and light novels, find reading sources, and choose automatic tracking, scores and favourites.
