@@ -79,7 +79,9 @@ Open **Settings → Phone Access** on your PC and enable **Local Access**. Conne
 
 ## Updates and your library
 
-In **Settings → Application updates**, check for a new desktop ZIP. Close OmniReader, extract the new ZIP to its own folder, then copy your existing `data/` folder and optional `.env` beside the new `OmniReader.exe`.
+From v3.1.1, choose **Settings → Application updates → Update & restart**. The app verifies the public ZIP before replacing its executable and runtime. It keeps your data and settings in place. You can opt into automatic updates, postpone a restart or restart immediately. The countdown pauses while reading. If the new reader fails to start, the updater attempts to restore the previous application files.
+
+For older versions, close OmniReader, extract the new ZIP to its own folder, then copy your existing `data/` folder and optional `.env` beside the new `OmniReader.exe`.
 
 If you are upgrading from the browser edition, close it with **Stop OmniReader.vbs** before copying your data. Offline chapters saved by the browser can be downloaded again in the desktop app.
 
