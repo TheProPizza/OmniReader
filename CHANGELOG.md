@@ -8,6 +8,17 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.3.3] - 2026-12-13
+
+- The AniList tab now shows reading and anime stats, top genres, recent activity, recommendations, followers and mutual friends. Account and sync controls remain in Settings.
+- Search groups more alternate titles together while keeping comics and novels separate. All reading sources remain available.
+- Choose Customise sidebar to reorder or hide tabs, or hide the sidebar and restore it from the left edge.
+- New portable ZIPs no longer include START-HERE.txt.
+
+## [3.3.2] - 2026-12-13
+
+- Search groups more alternate titles under one result while keeping comic and novel editions separate. You can still choose your preferred source.
+
 ## [3.3.1] - 2026-12-13
 
 - Reorder or hide individual desktop tabs from Customise sidebar. Hide the entire sidebar and restore it from the left edge. Your layout is saved on this device.
