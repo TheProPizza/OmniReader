@@ -8,6 +8,10 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.2.3] - 2026-12-13
+
+- Choose Connect to AniList and approve OmniReader in your browser. The Windows app now uses its registered callback automatically. Existing custom AniList connections keep their saved setup.
+
 ## [3.2.2] - 2026-12-13
 
 - Open AniList developer settings in your default browser from the desktop app. You can also copy the link and follow the setup instructions manually.
