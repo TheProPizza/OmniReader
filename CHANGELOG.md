@@ -8,6 +8,11 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.2.1] - 2026-12-13
+
+- Connect to AniList using a browser authorization code. Enter your AniList app’s Client ID and Client Secret once in Settings. OmniReader stores the secret encrypted on your PC.
+- Find update actions beside the installed version on wide screens. The automatic updates checkbox now sits beside its label on desktop and mobile.
+
 ## [3.2.0] - 2026-12-13
 
 - Choose Auto panel crop in comic reading settings to step through panels one at a time or scroll through them like a webtoon. Panels follow your reading direction, and pages without clear gutters stay whole.
