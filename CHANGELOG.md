@@ -8,6 +8,11 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.3.1] - 2026-12-13
+
+- Reorder or hide individual desktop tabs from Customise sidebar. Hide the entire sidebar and restore it from the left edge. Your layout is saved on this device.
+- Portable desktop ZIPs no longer include START-HERE.txt.
+
 ## [3.3.0] - 2026-12-13
 
 - Signing in brings your AniList manga and light novels into My Library. Automatic sync now finds new titles even when you start with zero matches. Use Import AniList library to restore titles you removed locally.
