@@ -8,6 +8,10 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.3.21] - 2026-12-14
+
+- The Sources page recognises installed MangaDot and Comix extensions when their website changes, so their switches are available without reinstalling.
+
 ## [3.3.20] - 2026-12-14
 
 - Discover opens straight to AniList rankings. Search for titles or authors without switching tabs.
