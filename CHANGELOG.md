@@ -8,6 +8,18 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.3.18] - 2026-12-14
+
+- Comic pages stay horizontally centred when zooming and resizing the reader. You can still drag to pan.
+
+## [3.3.17] - 2026-12-14
+
+- All sidebar and mobile navigation tabs now open at the top of the page.
+
+## [3.3.16] - 2026-12-14
+
+- Selecting Discover now opens the top of the page, even after scrolling down another tab.
+
 ## [3.3.15] - 2026-12-14
 
 - Continue after anime now checks MangaUpdates for more series, seasons and films. When an adaptation ends partway through a chapter, you can start with that chapter.
