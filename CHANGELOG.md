@@ -8,6 +8,30 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.3.15] - 2026-12-14
+
+- Continue after anime now checks MangaUpdates for more series, seasons and films. When an adaptation ends partway through a chapter, you can start with that chapter.
+
+## [3.3.14] - 2026-12-14
+
+- Choose **Continue after anime** on a comic’s title page to jump to a suggested chapter for supported seasons or save your own starting point. Guides cover selected seasons of Solo Leveling, Tower of God, Jujutsu Kaisen, Dandadan, Chainsaw Man and Frieren.
+
+## [3.3.13] - 2026-12-13
+
+- Recently read now uses the last AniList list update for titles without local reading history.
+
+## [3.3.12] - 2026-12-13
+
+- The AniList dashboard now includes an expandable local library breakdown. The separate Stats tab has been removed.
+
+## [3.3.11] - 2026-12-13
+
+- The AniList dashboard keeps available stats and friend details when a request partly fails, retries rate-limited requests and explains connection errors.
+
+## [3.3.10] - 2026-12-13
+
+- Wide title pages now show the synopsis beside the cover and reading controls, with available sources in a full-width row underneath.
+
 ## [3.3.9] - 2026-12-13
 
 - Removed the File menu bar beneath the Windows title bar to give the reader more space.
