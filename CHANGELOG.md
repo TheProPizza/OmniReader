@@ -8,6 +8,17 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.3.20] - 2026-12-14
+
+- Discover opens straight to AniList rankings. Search for titles or authors without switching tabs.
+- Featured stories now use banner art. Library covers decorate page headers and Continue reading, and AniList activity and suggestions include thumbnails.
+
+## [3.3.19] - 2026-12-14
+
+- Following and Followers now show profile pictures, episodes watched and chapters read in compact tiles.
+
+- Title pages use matching controls for related books and reading guides. Switch between reading order and release year in the series timeline, with cover previews and a highlighted current title.
+
 ## [3.3.18] - 2026-12-14
 
 - Comic pages stay horizontally centred when zooming and resizing the reader. You can still drag to pan.
