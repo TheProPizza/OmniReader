@@ -8,6 +8,10 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.3.22] - 2026-12-18
+
+- Installed comic sources now appear alongside the default tiles, even when paused or filtered out of the catalogue. Removing a source refreshes the tiles and checks that the extension was removed.
+
 ## [3.3.21] - 2026-12-14
 
 - The Sources page recognises installed MangaDot and Comix extensions when their website changes, so their switches are available without reinstalling.
