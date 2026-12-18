@@ -8,6 +8,13 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.3.24] - 2026-12-18
+
+- OmniReader now opens maximised on Windows.
+- Continue reading now uses wide series artwork when available and shows a smaller, centered cover crop otherwise.
+- Uninstalling a comic extension from the catalogue now checks that the engine removed it before showing a success message.
+- If the LNReader catalogue is unreachable, Sources now stops showing the loading indicator and explains how to retry.
+
 ## [3.3.23] - 2026-12-18
 
 - Restored the four default comic source tiles. Additional installed sources appear below in a compact list filtered by language, with English selected by default.
