@@ -8,6 +8,10 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.3.23] - 2026-12-18
+
+- Restored the four default comic source tiles. Additional installed sources appear below in a compact list filtered by language, with English selected by default.
+
 ## [3.3.22] - 2026-12-18
 
 - Installed comic sources now appear alongside the default tiles, even when paused or filtered out of the catalogue. Removing a source refreshes the tiles and checks that the extension was removed.
