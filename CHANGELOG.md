@@ -8,6 +8,15 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.3.25] - 2026-12-18
+
+- Opening a title now reveals a panoramic backdrop that fades behind its details, with cover art when a wide banner is unavailable.
+- The four default comic sources have a Recommended badge. Installed extensions appear directly below them with the same controls and a language selector for multilingual sources.
+- MangaDex is now available only as an optional extension. Existing library records and progress are kept. Install the extension and select its edition to read online.
+
+- Windows now opens maximised with a dark OmniReader splash that fades into the app as it finishes loading.
+- Discover, Continue reading, title pages and page headers now look for wide series or adaptation banners before using cover artwork.
+
 ## [3.3.24] - 2026-12-18
 
 - OmniReader now opens maximised on Windows.
