@@ -8,6 +8,10 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.3.26] - 2026-12-19
+
+- Library, Sources, Reading History and Downloads rotate through four anime poster layouts every five minutes, with library artwork as a fallback.
+
 ## [3.3.25] - 2026-12-18
 
 - Opening a title now reveals a panoramic backdrop that fades behind its details, with cover art when a wide banner is unavailable.
