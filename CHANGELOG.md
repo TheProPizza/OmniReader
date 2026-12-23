@@ -8,6 +8,11 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.3.28] - 2026-12-23
+
+- Search groups more editions when sources list creators differently or confirm a subtitle. Expand grouped editions to see each listing, or use Exact titles to narrow results without searching again.
+- Search recognizes titles typed without spaces and matches creator names in returned results. Grouped titles rank by their closest matching edition.
+
 ## [3.3.27] - 2026-12-23
 
 - Search checks up to six sources at once and keeps matches visible when a source fails or times out. Retry a failed source individually, or use Load more stories when a keyword search pauses after empty or incomplete results.
