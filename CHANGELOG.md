@@ -8,6 +8,11 @@ History was reconstructed from versioned source, packaged-download documentation
 
 <!-- Add public, user-facing notes here before changing the version. -->
 
+## [3.3.27] - 2026-12-23
+
+- Search checks up to six sources at once and keeps matches visible when a source fails or times out. Retry a failed source individually, or use Load more stories when a keyword search pauses after empty or incomplete results.
+- The Windows updater retries cleanup when files are locked and checks for leftover update folders on later launches. It leaves staged updates, recovery files and unrecognized contents untouched.
+
 ## [3.3.26] - 2026-12-19
 
 - Library, Sources, Reading History and Downloads rotate through four anime poster layouts every five minutes, with library artwork as a fallback.
